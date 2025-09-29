@@ -21,8 +21,8 @@ forge script script/0.1_Deploy.s.sol --rpc-url $ARBITRUM_RPC --broadcast --ether
 
 demo deployments (referenced in the blog article):
 
-Mainnet Sepolia: [0xd2e134CcF16B94AA720C219c9C648739bb1c5831](https://sepolia.etherscan.io/address/0xd2e134CcF16B94AA720C219c9C648739bb1c5831)
-Arbitrum Sepolia: [0xd2e134CcF16B94AA720C219c9C648739bb1c5831](https://sepolia.arbiscan.io/address/0xd2e134CcF16B94AA720C219c9C648739bb1c5831)
+- Mainnet Sepolia: [0xd2e134CcF16B94AA720C219c9C648739bb1c5831](https://sepolia.etherscan.io/address/0xd2e134CcF16B94AA720C219c9C648739bb1c5831)
+- Arbitrum Sepolia: [0xd2e134CcF16B94AA720C219c9C648739bb1c5831](https://sepolia.arbiscan.io/address/0xd2e134CcF16B94AA720C219c9C648739bb1c5831)
 
 Token ownership looks currently like this:
 
@@ -50,13 +50,13 @@ demo transactions:
 
 #### Ethereum Sepolia
 
-✅ [Success] Hash: [0x35e648942cd5996337223150d7411d73224102dd7aa588312d00e341d28d7148](https://sepolia.etherscan.io/tx/0x35e648942cd5996337223150d7411d73224102dd7aa588312d00e341d28d7148)
-✅ [Success] Hash: [0xdbaa482c0030fa533eac4da07a96a5caaa503d6863d5dd208dc3a3aa780bc83d](https://sepolia.etherscan.io/tx/0xdbaa482c0030fa533eac4da07a96a5caaa503d6863d5dd208dc3a3aa780bc83d)
+- [0x35e648942cd5996337223150d7411d73224102dd7aa588312d00e341d28d7148](https://sepolia.etherscan.io/tx/0x35e648942cd5996337223150d7411d73224102dd7aa588312d00e341d28d7148)
+- [0xdbaa482c0030fa533eac4da07a96a5caaa503d6863d5dd208dc3a3aa780bc83d](https://sepolia.etherscan.io/tx/0xdbaa482c0030fa533eac4da07a96a5caaa503d6863d5dd208dc3a3aa780bc83d)
 
 #### Arbitrum Sepolia
 
-✅ [Success] Hash: [0xfe6f8c0347aebfcdf6e53eedb3b71062797c2d4be5e82cae99f4a3de583477ad](https://sepolia.arbiscan.io/tx/0xfe6f8c0347aebfcdf6e53eedb3b71062797c2d4be5e82cae99f4a3de583477ad)
-✅ [Success] Hash: [0xb4d1fd8a76cb493eacf6997ba4a912a16d24116ce2086e5b4e5a8d0053834f10](https://sepolia.arbiscan.io/tx/0xb4d1fd8a76cb493eacf6997ba4a912a16d24116ce2086e5b4e5a8d0053834f10)
+- [0xfe6f8c0347aebfcdf6e53eedb3b71062797c2d4be5e82cae99f4a3de583477ad](https://sepolia.arbiscan.io/tx/0xfe6f8c0347aebfcdf6e53eedb3b71062797c2d4be5e82cae99f4a3de583477ad)
+- [0xb4d1fd8a76cb493eacf6997ba4a912a16d24116ce2086e5b4e5a8d0053834f10](https://sepolia.arbiscan.io/tx/0xb4d1fd8a76cb493eacf6997ba4a912a16d24116ce2086e5b4e5a8d0053834f10)
 
 ### Set Peers (script 0.3)
 
@@ -69,8 +69,8 @@ forge script script/0.3_SetPeers_Arbitrum.s.sol --rpc-url $ARBITRUM_RPC --broadc
 
 demo transactions:
 
-✅ [Success] Hash: [0x5e8493c6d46fb0c4eb1c2e659329461fab07364faf80888003963a7ebaae2982](https://sepolia.etherscan.io/tx/0x5e8493c6d46fb0c4eb1c2e659329461fab07364faf80888003963a7ebaae2982)
-✅ [Success] Hash: [0x56360a8c03dcaa0603100704d7d2ea844e7e723b13cf818c088db87cb3e1eb8d](https://sepolia.arbiscan.io/tx/0x56360a8c03dcaa0603100704d7d2ea844e7e723b13cf818c088db87cb3e1eb8d)
+- [0x5e8493c6d46fb0c4eb1c2e659329461fab07364faf80888003963a7ebaae2982](https://sepolia.etherscan.io/tx/0x5e8493c6d46fb0c4eb1c2e659329461fab07364faf80888003963a7ebaae2982)
+- [0x56360a8c03dcaa0603100704d7d2ea844e7e723b13cf818c088db87cb3e1eb8d](https://sepolia.arbiscan.io/tx/0x56360a8c03dcaa0603100704d7d2ea844e7e723b13cf818c088db87cb3e1eb8d)
 
 ### Demo of normal OFT operations (Scripts 0.4 and 0.5)
 
@@ -82,11 +82,12 @@ Bridge `1000e18` tokens from mainnet to arbitrum:
 forge script script/0.4_Demo_Normal_Tx_Mainnet_to_Arbitrum.s.sol --rpc-url $MAINNET_RPC --broadcast -vvvv
 ```
 
-Send call on OFT:
-Mainnet Sepolia Tx:
+Send call on OFT (Mainnet Sepolia Tx):
+
 https://sepolia.etherscan.io/tx/0xc4fc209f2c778c9609f4ecd85131f778b11e03e6866696cc259e6f3275b1fd26
-execute302 call:
-Arbitrum Sepolia Tx:
+
+execute302 call (Arbitrum Sepolia Tx):
+
 https://sepolia.arbiscan.io/tx/0x9a3c2b7dc6212ca62acbe44d33e958ffc82e67955770c0a5acab9d65b3fd1fab
 
 And send `500e18` tokens back to mainnet:
@@ -97,9 +98,12 @@ forge script script/0.5_Demo_Normal_Tx_Arbitrum_to_Mainnet.s.sol --rpc-url $ARBI
 
 demo transactions:
 
-Arbitrum Sepolia Tx:
+Send call on OFT (Arbitrum Sepolia Tx):
+
 https://sepolia.arbiscan.io/tx/0x0d6126f09787552c35c4c78475dea82f51882c4532f02a2a761bb4166ce6bbfb
-Mainnet Sepolia Tx:
+
+execute302 call (Ethereum Sepolia Tx):
+
 https://sepolia.etherscan.io/tx/0x5c37adac11882cbc69cafb836c97a0c1d88c75087b122fb597e2b80f068bda79
 
 To summarize:
